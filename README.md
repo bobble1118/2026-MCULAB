@@ -1,6 +1,6 @@
 # 2026 微處理機實驗（MCU LAB）
 
-中正大學微處理機實驗課程教材。使用 ESP32-DevKit (WROOM-32)、PlatformIO、Arduino core 2.0.17。
+微處理機實驗課程教材。使用 ESP32-DevKit (WROOM-32)、PlatformIO、Arduino core 2.0.17。
 
 ## 課程內容
 
